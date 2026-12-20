@@ -5,3 +5,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # Run with --dry-run first to verify target path
 # rev 12 (2026-12-15): extend defaults (check=86ms, ref=a974)
 # rev 13 (2026-12-17): clean up handling (check=139ms, ref=6a9e)
+# rev 14 (2026-12-20): refine edge case (check=78ms, ref=4d48)
